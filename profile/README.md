@@ -14,7 +14,7 @@ A small team of senior engineers in Kyiv and London. You talk directly to the pe
 
 ### Open source
 
-Reference implementations of problems we solve for clients. Each has tests, CI and a README that states what it does not cover.
+Reference implementations of problems we solve for clients. Each has tests and a README that states what it does not cover.
 
 | Project | What it is |
 | --- | --- |
@@ -27,6 +27,9 @@ Reference implementations of problems we solve for clients. Each has tests, CI a
 | [agent-spend-guard](https://github.com/finchain-solutions/agent-spend-guard) | Spending limits, approvals and single-use mandates for AI agents that pay (Python) |
 | [ai-collections-agent](https://github.com/finchain-solutions/ai-collections-agent) | Overdue-invoice reminders, reply triage and disputes with an AI agent (Python) |
 | [payment-reliability-kit](https://github.com/finchain-solutions/payment-reliability-kit) | Idempotency, UNKNOWN state for PSP timeouts and reconciliation (Python) |
+| [payment-gateway](https://github.com/finchain-solutions/payment-gateway) | Reference payment gateway: provider failover, double-entry ledger, safe refunds, simulated providers (Python) |
+| [payment-idempotency](https://github.com/finchain-solutions/payment-idempotency) | Idempotency keys for payment APIs in one small file (Python) |
+| [payment-reconciliation](https://github.com/finchain-solutions/payment-reconciliation) | Matches your ledger against a provider's settlement file and lists every difference (Python) |
 
 ### How we build
 
