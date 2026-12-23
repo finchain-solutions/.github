@@ -12,6 +12,20 @@ A small team of senior engineers in Kyiv and London. You talk directly to the pe
 - **Blockchain:** smart contracts, security reviews, L2 and cross-chain integration
 - **Compliance engineering:** KYC/KYB, AML monitoring, travel rule, PCI DSS, DORA
 
+### Open source
+
+Reference implementations of problems we solve for clients. Each has tests, CI and a README that states what it does not cover.
+
+| Project | What it is |
+| --- | --- |
+| [payout-ledger](https://github.com/finchain-solutions/payout-ledger) | Double-entry ledger and payout engine for marketplaces and PayFacs (TypeScript, Postgres) |
+| [aml-transaction-monitor](https://github.com/finchain-solutions/aml-transaction-monitor) | Sanctions screening, behaviour rules, case management and an AI investigator under human control (Python) |
+| [stablecoin-escrow](https://github.com/finchain-solutions/stablecoin-escrow) | USDC/USDT escrow contract with arbitration and gasless signatures (Solidity, Foundry) |
+| [stablecoin-payment-gateway](https://github.com/finchain-solutions/stablecoin-payment-gateway) | Self-hosted USDC/USDT gateway: invoices, confirmations, reorgs, signed webhooks (Python) |
+| [agent-spend-guard](https://github.com/finchain-solutions/agent-spend-guard) | Spending limits, approvals and single-use mandates for AI agents that pay (Python) |
+| [ai-collections-agent](https://github.com/finchain-solutions/ai-collections-agent) | Overdue-invoice reminders, reply triage and disputes with an AI agent (Python) |
+| [payment-reliability-kit](https://github.com/finchain-solutions/payment-reliability-kit) | Idempotency, UNKNOWN state for PSP timeouts and reconciliation (Python) |
+
 ### How we build
 
 - Reconciliation, idempotency and failure handling go into the first version, not a later fix.
