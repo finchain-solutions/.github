@@ -14,7 +14,7 @@ A small team of senior engineers in Kyiv and London. You talk directly to the pe
 
 ### Open source
 
-Reference implementations of problems we solve for clients. Each has tests and a README that states what it does not cover.
+Reference implementations of common payment, fintech and Web3 problems. Each has tests and a README that states what it does not cover.
 
 | Project | What it is |
 | --- | --- |
