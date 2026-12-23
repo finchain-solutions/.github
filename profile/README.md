@@ -18,6 +18,8 @@ Reference implementations of problems we solve for clients. Each has tests, CI a
 
 | Project | What it is |
 | --- | --- |
+| [withdrawal-guard](https://github.com/finchain-solutions/withdrawal-guard) | Withdrawal policy engine in front of the signer: limits, cooling-off, human approvals, kill switch (Python) |
+| [rwa-fund-kit](https://github.com/finchain-solutions/rwa-fund-kit) | Contracts for a tokenised fund: permissioned shares, USDC subscriptions at NAV, income (Solidity, Foundry) |
 | [payout-ledger](https://github.com/finchain-solutions/payout-ledger) | Double-entry ledger and payout engine for marketplaces and PayFacs (TypeScript, Postgres) |
 | [aml-transaction-monitor](https://github.com/finchain-solutions/aml-transaction-monitor) | Sanctions screening, behaviour rules, case management and an AI investigator under human control (Python) |
 | [stablecoin-escrow](https://github.com/finchain-solutions/stablecoin-escrow) | USDC/USDT escrow contract with arbitration and gasless signatures (Solidity, Foundry) |
