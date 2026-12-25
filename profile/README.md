@@ -28,6 +28,7 @@ Reference implementations of common payment, fintech and Web3 problems. Each has
 | [ai-collections-agent](https://github.com/finchain-solutions/ai-collections-agent) | Overdue-invoice reminders, reply triage and disputes with an AI agent (Python) |
 | [payment-reliability-kit](https://github.com/finchain-solutions/payment-reliability-kit) | Idempotency, UNKNOWN state for PSP timeouts and reconciliation (Python) |
 | [payment-gateway](https://github.com/finchain-solutions/payment-gateway) | Reference payment gateway: provider failover, double-entry ledger, safe refunds, simulated providers (Python) |
+| [payment-webhook-verifier](https://github.com/finchain-solutions/payment-webhook-verifier) | Checks webhook signatures from Stripe, Adyen, Checkout.com, Square, Paddle and GoCardless, with an inbox that handles duplicates and crashes (Python) |
 | [payment-idempotency](https://github.com/finchain-solutions/payment-idempotency) | Idempotency keys for payment APIs in one small file (Python) |
 | [payment-reconciliation](https://github.com/finchain-solutions/payment-reconciliation) | Matches your ledger against a provider's settlement file and lists every difference (Python) |
 
