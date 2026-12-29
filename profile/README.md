@@ -18,6 +18,7 @@ Reference implementations of common payment, fintech and Web3 problems. Each has
 
 | Project | What it is |
 | --- | --- |
+| [hyperliquid-trading-terminal](https://github.com/finchain-solutions/hyperliquid-trading-terminal) | Trading interface for Hyperliquid perpetuals: demo on live prices, risk checks before signing, optional builder fee (TypeScript, React) |
 | [withdrawal-guard](https://github.com/finchain-solutions/withdrawal-guard) | Withdrawal policy engine in front of the signer: limits, cooling-off, human approvals, kill switch (Python) |
 | [rwa-fund-kit](https://github.com/finchain-solutions/rwa-fund-kit) | Contracts for a tokenised fund: permissioned shares, USDC subscriptions at NAV, income (Solidity, Foundry) |
 | [payout-ledger](https://github.com/finchain-solutions/payout-ledger) | Double-entry ledger and payout engine for marketplaces and PayFacs (TypeScript, Postgres) |
